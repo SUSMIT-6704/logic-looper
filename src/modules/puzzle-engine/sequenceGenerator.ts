@@ -1,4 +1,4 @@
-export function generateSequencePuzzle(seedNumber: number, difficulty: number) {
+export function generateSequencePuzzle(seedNumber: number, _difficulty: number) {
 
   const base = (seedNumber % 5) + 2
 
